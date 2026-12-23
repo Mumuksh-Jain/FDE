@@ -1,0 +1,32 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables / secrets (for later weeks)
+.env
+.env.*
+!.env.example
+
+# IDE / editor settings
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs & local databases (for later weeks)
+*.log
+*.db
+*.sqlite3
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
