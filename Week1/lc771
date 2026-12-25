@@ -1,0 +1,10 @@
+class Solution:
+    def numJewelsInStones(self, jewels: str, stones: str) -> int:
+       counts={}
+       for ch in stones:
+        counts[ch]=counts.get(ch,0)+1
+       total=0
+       for j in jewels:
+        total+=counts.get(j,0)
+       return total 
+        
