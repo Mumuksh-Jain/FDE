@@ -23,3 +23,41 @@ def merge_teams(team_a,team_b):
     return result    
 
 print(merge_teams(team_a,team_b))
+
+users = {
+    "Rahul": "admin",
+    "Aman": "technician",
+    "Priya": "admin",
+    "Neha": "technician",
+    "Karan": "manager"
+}
+def reverse_dict(users):
+    result={}
+    for user,role in users.items():
+        result.setdefault(role, []).append(user)
+    return result
+
+sales = {
+    "Rahul": [
+        {"product": "keyboard", "amount": 1500},
+        {"product": "mouse", "amount": 700}
+    ],
+    "Aman": [
+        {"product": "monitor", "amount": 12000},
+        {"product": "mouse", "amount": 700}
+    ],
+    "Priya": [
+        {"product": "keyboard", "amount": 1500}
+    ]
+}
+def total_sales(sales):
+    totals = {}
+    for customer, items in sales.items():
+        total = 0
+        for sale in items:
+            total += sale["amount"]
+        totals[customer] = total
+    return totals
+
+print(reverse_dict(users))
+print(total_sales(sales))
